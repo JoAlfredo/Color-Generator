@@ -8,7 +8,7 @@ Color finder from white, through the chosen color to black.
 
 
 
-## Tecnologies
+## :gear: Tecnologies
 - Vitejs <br />
 - React 18 <br />
 - Vercel
